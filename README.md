@@ -1,5 +1,10 @@
 # Browser Game Playable Prototype Brief Skill for Grok
 
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
+![Animated demo](demo.gif)
+
+
 A browser game playable prototype brief skill for Grok that briefs a playable browser game prototype from one request: core loop, controls, win/lose, and test plan.
 
 This browser game playable prototype brief is for creators and builders who use Grok and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable browser game playable prototype brief workflow instead of improvising each time.
